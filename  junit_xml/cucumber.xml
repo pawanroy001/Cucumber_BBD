@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite errors="0" failures="1" name="io.cucumber.core.plugin.JUnitFormatter" skipped="0" tests="1" time="57.177">
+    <testcase classname="Checking Login &amp; Logout Functionalities of Swag Labs" name="EndToEnd Testing Swag Labs Functionalities" time="56.969">
+        <failure message="Expected condition failed: waiting for element found by By.cssSelector: button[data-test='add-to-cart-sauce-labs-backpack'] to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;button[data-test='add-to-cart-sauce-labs-backpack']&quot;}.&#13;&#10;(tried for 10 seconds with 500 milliseconds interval)&#10;Build info: version: '4.40.0', revision: 'b3333f1'&#10;System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'&#10;Driver info: org.openqa.selenium.edge.EdgeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 145.0.3800.58, fedcm:accounts: true, goog:processID: 18348, ms:edgeOptions: {debuggerAddress: localhost:60949}, msedge: {msedgedriverVersion: 145.0.3800.58 (64ad1900648f..., userDataDir: C:\Users\PAWAN2~1.KUM\AppDa...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60949/devtoo..., se:cdpVersion: 145.0.3800.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: a80eeafeb9e6820c7d00ccf496569cef" type="org.openqa.selenium.TimeoutException"><![CDATA[Given User Should Open Chrome Browser.......................................passed
+When User Should Enter Url in Broswer.......................................passed
+When User Should Navigate Home Page.........................................passed
+And Enter Username ans Password in Edit Box.................................passed
+And Click on Login PushButton...............................................passed
+Then Message Display Swag Labs Successfully.................................passed
+Then Place handover on Sauce Lab BackPack item and Click....................passed
+Then Click on Add To Cart PushButton........................................passed
+Then Click on Continue Shopping PushButton..................................passed
+And User Should Place handover on Sauce Labs Bike Light item................passed
+And Click on Add To Cart PushButton.........................................failed
+And Click On Checkout.......................................................skipped
+Then User Should Quit Swag Labs Application.................................skipped
+
+StackTrace:
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by By.cssSelector: button[data-test='add-to-cart-sauce-labs-backpack'] to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"button[data-test='add-to-cart-sauce-labs-backpack']"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 145.0.3800.58, fedcm:accounts: true, goog:processID: 18348, ms:edgeOptions: {debuggerAddress: localhost:60949}, msedge: {msedgedriverVersion: 145.0.3800.58 (64ad1900648f..., userDataDir: C:\Users\PAWAN2~1.KUM\AppDa...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60949/devtoo..., se:cdpVersion: 145.0.3800.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a80eeafeb9e6820c7d00ccf496569cef
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+	at StepDefinition.TestCaseDesignSteps.click_on_add_to_cart_push_button(TestCaseDesignSteps.java:178)
+	at ✽.Click on Add To Cart PushButton(file:///C:/Bootcamp_SeleniumTesting2026/Cucumber_BBD/Features/EndToEndTesting.feature:15)
+]]></failure>
+    </testcase>
+</testsuite>
